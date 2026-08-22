@@ -91,6 +91,12 @@ a {
     max-width: 1040px;
 }
 
+.features,
+.pricing,
+.faq {
+    scroll-margin-top: 110px;
+}
+
 .faq .container {
     max-width: 900px;
 }
@@ -439,7 +445,7 @@ nav {
 
 .pricing-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 24px;
     margin-top: 45px;
 }
@@ -449,6 +455,9 @@ nav {
     border-radius: 20px;
     border: 1px solid #ECECEC;
     transition: .3s;
+    display: flex;
+    flex-direction: column;
+    position: relative;
 }
 
 .pricing-card:hover {
@@ -466,15 +475,40 @@ nav {
 }
 
 .popular {
+    position: absolute;
     top: -12px;
     right: 20px;
     font-size: 11px;
     padding: 7px 14px;
+    border-radius: 999px;
+    color: #04684A;
+    background: #E8F6F0;
 }
 
 .pricing-card h3 {
     font-size: 24px;
     margin: 18px 0;
+}
+
+.plan-description {
+    min-height: 72px;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.plan-fit {
+    min-height: 48px;
+    margin: 18px 0 20px;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.pricing-card h4 {
+    margin-bottom: 4px;
+    font-size: 14px;
+    color: #111;
 }
 
 .price {
@@ -485,6 +519,7 @@ nav {
 .price-note {
     margin: 8px 0 24px;
     font-size: 14px;
+    color: #666;
 }
 
 .pricing-card ul {
@@ -510,6 +545,78 @@ nav {
     border-bottom: none;
 }
 
+.plan-note {
+    min-height: 48px;
+    margin: 0 0 24px;
+    color: #666;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.pricing-card .btn,
+.pricing-card .btn-outline {
+    margin-top: auto;
+    text-align: center;
+}
+
+.price-custom {
+    font-size: 38px;
+}
+
+.scanner-addon {
+    margin-top: 32px;
+    padding: 28px 30px;
+    border: 1px solid #DCEBE5;
+    border-radius: 16px;
+    background: #F5FBF8;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.scanner-addon .section-badge {
+    margin-bottom: 8px;
+    font-size: 11px;
+}
+
+.scanner-addon h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.scanner-addon p {
+    color: #666;
+    line-height: 1.6;
+    max-width: 520px;
+}
+
+.scanner-costs {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-shrink: 0;
+}
+
+.scanner-costs div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 125px;
+}
+
+.scanner-costs span {
+    color: #666;
+    font-size: 13px;
+}
+
+.scanner-costs em {
+    color: #04684A;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+}
+
 .pricing-footer {
     margin-top: 35px;
     font-size: 14px;
@@ -518,6 +625,16 @@ nav {
 @media(max-width:900px) {
     .pricing-grid {
         grid-template-columns: 1fr;
+    }
+
+    .scanner-addon,
+    .scanner-costs {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .scanner-costs {
+        gap: 16px;
     }
 }
 
